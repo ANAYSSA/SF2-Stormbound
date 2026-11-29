@@ -16,7 +16,7 @@ Download the **APK**, **IPA**, and **Mac server ZIP** from [Releases](https://gi
 4. On each phone, open the **Online** act. The lobby discovers a compatible server automatically; no address, port, or room code needs to be typed.
 5. Choose a player and send a challenge. The other player accepts it.
 
-Automatic discovery uses Bonjour. Guest Wi-Fi with client isolation may block discovery or the connection. Manual connection remains available as a fallback. With several local servers, Android offers a choice; iPhone joins the first compatible server. Manual mode lets you choose a different room.
+Automatic discovery uses Bonjour. If it receives no response, Android also checks a single discovery port (TCP 22223) on its current private Wi-Fi subnet, bounded to 8 seconds and at most a /24. Guest Wi-Fi with client isolation may block discovery or the connection. Manual connection remains available as a fallback. With several local servers, Android offers a choice; iPhone joins the first compatible server. Manual mode lets you choose a different room.
 
 ## Mod features
 
