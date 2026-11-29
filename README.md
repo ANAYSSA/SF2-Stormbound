@@ -26,7 +26,7 @@ Automatic discovery uses Bonjour. Guest Wi-Fi with client isolation may block di
 - The knuckle special uses two Forward taps and sends the opponent into the custom run/push-up sequence.
 - Local mod menus, Act VIII encounters, a 999-second timer, and a player-usable Titan sword.
 - A separate Online act, a local lobby, mirrored presentation for the second player, and three-round matches without campaign rewards.
-- Player names and equipped items are exchanged before a match. LAN equipment uses normalized stats; campaign upgrades and enchantments are not applied in LAN.
+- Player names and equipped items are exchanged before a match. LAN uses a shared WarriorPower=1000 preset and base catalog item properties; campaign upgrades and enchantments are not applied in LAN.
 
 The included `ПРИЁМЫ.txt` documents the preserved mod controls. Features inherited from earlier builds are not a guarantee that every move and equipment combination has been tested on both platforms.
 
