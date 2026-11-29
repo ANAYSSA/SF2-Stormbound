@@ -1,22 +1,22 @@
 # SF2 Stormbound
 
-An experimental Shadow Fight 2 mod for **iOS and Android ARM64**, with Hermit abilities and local multiplayer through a server running on your Mac.
+An experimental Shadow Fight 2 mod for **iOS and Android ARM64**, with Hermit abilities and a built-in local multiplayer host. One phone hosts the room; the other joins over the same Wi-Fi. A computer is not required for hosting.
 
 This is an independent community modification, not an official Nekki release. This repository contains release downloads and instructions; it does not contain your saves, device logs, signing keys, or private project files.
 
 ## Downloads
 
-Download the **APK**, **IPA**, and **Mac server ZIP** from [Releases](https://github.com/ANAYSSA/SF2-Stormbound/releases). Install all three from the same release. An IPA needs to be signed for your iPhone; opening it in a browser does not install it.
+Download the **APK** and **IPA** from [Releases](https://github.com/ANAYSSA/SF2-Stormbound/releases). Use the paired downloads from the release: Android test5.1 is compatible with iOS test5; an already installed iOS test5 does not need reinstalling. The desktop server is optional. An IPA needs to be signed for your iPhone; opening it in a browser does not install it.
 
 ## Play on the same Wi-Fi
 
-1. Connect the Mac and both phones to the same Wi-Fi network.
-2. Extract the server ZIP and run `SERVER/Запустить сервер.command`, or run `python3 start_server.py --lan` from the `SERVER` directory. Python 3.10 or newer is required.
-3. Allow local network access when the system asks. Keep the server running.
-4. On each phone, open the **Online** act. The lobby discovers a compatible server automatically; no address, port, or room code needs to be typed.
-5. Choose a player and send a challenge. The other player accepts it.
+1. Connect both phones to the same Wi-Fi network and allow local network access when asked.
+2. On each phone, open the **Online** act.
+3. One player chooses **Create room**; the other chooses **Find players**. No address, port, or code needs to be typed.
+4. Choose a player and send a challenge. The other player accepts it.
+5. Keep the hosting phone in the game. Closing the lobby keeps the room open; disconnecting the host closes it. On iOS, backgrounding the game also stops hosting.
 
-Automatic discovery uses Bonjour. If it receives no response, Android also checks a single discovery port (TCP 22223) on its current private Wi-Fi subnet, bounded to 8 seconds and at most a /24. Guest Wi-Fi with client isolation may block discovery or the connection. Manual connection remains available as a fallback. With several local servers, Android offers a choice; iPhone joins the first compatible server. Manual mode lets you choose a different room.
+Automatic discovery uses Bonjour. If it receives no response, both platforms also check a single discovery port (TCP 22223) on its current private Wi-Fi subnet, bounded to 8 seconds and at most a /24. Guest Wi-Fi with client isolation may block discovery or the connection. Manual connection remains available as a fallback. With several local servers, Android offers a choice; iPhone joins the first compatible server. Manual mode lets you choose a different room.
 
 ## Mod features
 
@@ -28,12 +28,13 @@ Automatic discovery uses Bonjour. If it receives no response, Android also check
 - A separate Online act, a local lobby, mirrored presentation for the second player, and three-round matches without campaign rewards.
 - Player names and equipped items are exchanged before a match. LAN uses a shared WarriorPower=1000 preset and base catalog item properties; campaign upgrades and enchantments are not applied in LAN.
 
-The included `ПРИЁМЫ.txt` documents the preserved mod controls. Features inherited from earlier builds are not a guarantee that every move and equipment combination has been tested on both platforms.
+The release's `MOVES-RU.txt` documents the preserved mod controls. Features inherited from earlier builds are not a guarantee that every move and equipment combination has been tested on both platforms.
 
 ## Current status and limits
 
 This is a **test release**. The release notes list the tests actually completed, including whether a full iPhone–Android fight has been verified.
 
+- Built-in rooms allow two players, including the hosting phone.
 - The server coordinates inputs; each phone runs its own game simulation. A detected mismatch stops the match. State recovery/resynchronization is not implemented.
 - This is LAN play through your own server, not official raids, Game Center matchmaking, or an Internet matchmaking service.
 - Android downloads target ARM64 only and use the mod's own signing certificate. They cannot update an official APK with a different signature.
