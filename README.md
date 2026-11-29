@@ -6,17 +6,21 @@ This is an independent community modification, not an official Nekki release. Th
 
 ## Downloads
 
-Download the **APK** and **IPA** from [Releases](https://github.com/ANAYSSA/SF2-Stormbound/releases). Use the paired downloads from the release: Android test5.1 is compatible with iOS test5; an already installed iOS test5 does not need reinstalling. The desktop server is optional. An IPA needs to be signed for your iPhone; opening it in a browser does not install it.
+Download the **Android APK ZIP** and **IPA** from [Releases](https://github.com/ANAYSSA/SF2-Stormbound/releases). Use both **test6** downloads together. Extract the APK from its ZIP before installing. Older test5/test5.1 clients do not support the new selection contract. The desktop server is optional. An IPA needs to be signed for your iPhone; opening it in a browser does not install it.
 
 ## Play on the same Wi-Fi
 
 1. Connect both phones to the same Wi-Fi network and allow local network access when asked.
 2. On each phone, open the **Online** act.
 3. One player chooses **Create room**; the other chooses **Find players**. No address, port, or code needs to be typed.
-4. Choose a player and send a challenge. The other player accepts it.
+4. Choose your fighter and arena before sending a challenge. Shadow uses your equipped items; other fighters use their own mobile presets. The inviter chooses the arena. The other player accepts the challenge.
 5. Keep the hosting phone in the game. Closing the lobby keeps the room open; disconnecting the host closes it. On iOS, backgrounding the game also stops hosting.
 
 Automatic discovery uses Bonjour. If it receives no response, both platforms also check a single discovery port (TCP 22223) on its current private Wi-Fi subnet, bounded to 8 seconds and at most a /24. Guest Wi-Fi with client isolation may block discovery or the connection. Manual connection remains available as a fallback. With several local servers, Android offers a choice; iPhone joins the first compatible server. Manual mode lets you choose a different room.
+
+## Fighters and arenas
+
+The current LAN menu offers Shadow, Lynx, Hermit, Butcher, Wasp, Widow and Shogun, plus six arenas. This is a finite roster using existing mobile resources, not the complete Switch roster. Android Unity resources are stored uncompressed inside the APK for direct reads, so the APK is approximately 1.9 GB; its ZIP download is smaller.
 
 ## Mod features
 
